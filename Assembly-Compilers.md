@@ -2,18 +2,18 @@
 
 # _Popular Assembly language compilers_:
 
-1. MASM (Microsoft Macro Assembler) – Not Supported
-Reason: this project is written for Unix-like systems only.
+1. **MASM** (Microsoft Macro Assembler) – Not Supported
+  * Reason: this project is written for Unix-like systems only.
 
 
-2. NASM (Netwide Assembler)
+2. **NASM** (Netwide Assembler)
   * Open-source, cross-platform assembler for x86 and x86-64.
 
   * Supports multiple object file formats.
 
   * [Wikipedia](https://en.wikipedia.org/wiki/Netwide_Assembler)
 
-3. GAS (GNU Assembler)
+3. **GAS** (GNU Assembler)
   * Part of the GNU Compiler Collection (GCC).
 
   * Default assembler for Unix-like systems.
@@ -22,10 +22,10 @@ Reason: this project is written for Unix-like systems only.
 
   * [Wikipedia](https://en.wikipedia.org/wiki/GNU_Assembler)
 
-4. FASM (Flat Assembler) – Not Supported
-Reason: FASM already have ASMZ goal feature(making compilation of Assembler files as easier as possible).
+4. **FASM** (Flat Assembler) – Not Supported
+  * Reason: FASM already have ASMZ goal feature(making compilation of Assembler files as easier as possible).
 
-5. YASM
+5. **YASM**
   * Rewrite of NASM with additional features.
 
   * Supports x86 and x86-64.
