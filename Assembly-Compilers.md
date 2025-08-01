@@ -6,14 +6,14 @@
   * Reason: this project is written for Unix-like systems only.
 
 
-2. **NASM** (Netwide Assembler)
+2. **NASM** (Netwide Assembler) - Recommended
   * Open-source, cross-platform assembler for x86 and x86-64.
 
   * Supports multiple object file formats.
 
   * [Wikipedia](https://en.wikipedia.org/wiki/Netwide_Assembler)
 
-3. **GAS** (GNU Assembler)
+3. **GAS** (GNU Assembler) - Recommended
   * Part of the GNU Compiler Collection (GCC).
 
   * Default assembler for Unix-like systems.
