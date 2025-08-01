@@ -24,7 +24,7 @@
 
 
 # _Choosing a Linker_:
-Linux/ELF: GNU ld, lld, gold.
+Linux/Unix: ld, lld, gold.
 
 Windows: lld.
 
