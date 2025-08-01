@@ -1,6 +1,6 @@
 **Assembly language is a low-level programming language that is specific to a particular computer architecture. Various assemblers (compilers for Assembly) exist for different platforms and purposes.**
 
-_Popular Assembly language compilers_:
+# _Popular Assembly language compilers_:
 
 1. MASM (Microsoft Macro Assembler) – Not Supported
 Reason: this project is written for Unix-like systems only.
@@ -32,8 +32,9 @@ Reason: FASM already have ASMZ goal feature(making compilation of Assembler file
 
   * [Wikipedia](https://en.wikipedia.org/wiki/Yasm)
 
-_Choosing an Assembler_
-Windows development: NASM
+# _Choosing an Assembler_:
+
+Windows: NASM
 
 Linux/Unix: GAS, NASM, YASM
 
